@@ -1,0 +1,35 @@
+{
+  "name": "mnemox",
+  "version": "1.0.0",
+  "description": "mnemox is a JavaScript framework for building production-grade AI agent workflows. Define your steps once. Stepwise handles the rest. It automatically persists workflow state via UUID sessions, resumes from the exact step where execution stopped, prevents infinite loops through threshold-based hallucination detection, and injects global request context through vector search so your steps stay aware without manual metadata passing. Built for developers who need their AI pipelines to actually be reliable.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mdrayaanpasha/mnemox.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mdrayaanpasha/mnemox/issues"
+  },
+  "homepage": "https://github.com/mdrayaanpasha/mnemox#readme",
+  "devDependencies": {
+    "prisma": "^6.19.2"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.30",
+    "@ai-sdk/groq": "^3.0.24",
+    "@ai-sdk/openai": "^3.0.30",
+    "@prisma/adapter-pg": "^7.4.1",
+    "@prisma/client": "^6.19.2",
+    "ai": "^6.0.97",
+    "dotenv": "^17.3.1",
+    "pg": "^8.18.0",
+    "zod": "^4.3.6"
+  }
+}
